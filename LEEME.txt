@@ -1,0 +1,39 @@
+LA JUGUETERÍA — VERSIÓN PORTÁTIL MEJORADA
+
+ESTRUCTURA DE CARPETAS
+LA_JUGUETERIA/
+  index.html
+  LEEME.txt
+  ADMINISTRADOR/
+    (aquí se crea cuenta_administrador.json al configurar tu contraseña)
+  DATOS/
+    (aquí se crea datos_tienda.json con productos, clientes, pedidos y configuración)
+    IMAGENES/
+      (aquí se guardan copias de las fotografías que subas)
+
+PRIMER USO
+1. Extrae toda la carpeta LA_JUGUETERIA en tu computadora.
+2. Abre index.html con Google Chrome o Microsoft Edge actualizado.
+3. Pulsa “Administrar” y luego “Conectar carpeta principal”. Selecciona la carpeta LA_JUGUETERIA que acabas de extraer.
+4. La primera vez crea tu contraseña privada. La clave se guarda como hash en ADMINISTRADOR/cuenta_administrador.json; no se guarda como texto legible.
+5. Ingresa al panel y agrega/edita productos. Usa “Guardar cambios” cuando termines.
+
+USAR EN OTRA COMPUTADORA
+1. Copia la carpeta LA_JUGUETERIA completa a una memoria USB, disco externo o almacenamiento en la nube.
+2. En la otra PC, copia la carpeta completa a un lugar local.
+3. Abre index.html con Chrome o Edge.
+4. Pulsa Administrar > Conectar carpeta principal y selecciona esa carpeta copiada.
+5. El sistema leerá el archivo DATOS/datos_tienda.json y validará la contraseña usando ADMINISTRADOR/cuenta_administrador.json.
+
+QUÉ SE GUARDA
+- ADMINISTRADOR/cuenta_administrador.json: salt y hash de la contraseña del administrador. Desde el panel puedes cambiar la contraseña; el archivo se actualiza.
+- DATOS/datos_tienda.json: productos, precios, descripciones, categorías, stock, usuarios registrados, pedidos, canasta y configuración de contacto/pago.
+- DATOS/IMAGENES: copias de las imágenes cargadas. Las imágenes también quedan incluidas en datos_tienda.json para que el catálogo pueda mostrarlas al mover la carpeta a otra PC.
+
+IMPORTANTE
+- Para seleccionar carpetas se requiere Chrome o Edge actualizado. Debes volver a conectar la carpeta al abrir la tienda en una nueva sesión o PC.
+- Copia SIEMPRE la carpeta LA_JUGUETERIA completa para trasladar los datos. No copies solo index.html.
+- No compartas la carpeta ADMINISTRADOR. Aunque la contraseña está guardada como hash, esta es una aplicación local, no un servidor profesional; no es adecuada para almacenar información sensible ni para un comercio público con acceso remoto.
+- La contraseña de administrador es distinta de las cuentas de clientes. El panel permite consultar los clientes registrados.
+- No hay integración con Tiendanube ni cobro automático de tarjeta, Yape o Plin. El checkout sigue coordinándose por WhatsApp.
+- Si tienes información antigua guardada en el navegador, conecta una carpeta nueva y guarda cambios para generar el primer archivo portátil. Los datos que ya estén en una carpeta seleccionada pueden cargarse al volver a conectar.
