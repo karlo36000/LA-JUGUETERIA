@@ -11,7 +11,8 @@ Get-ChildItem -LiteralPath $source -File -ErrorAction SilentlyContinue |
 
 $catalogPath = Join-Path $repo "catalogo.json"
 if (Test-Path $catalogPath) {
-    $catalog = Get-Content -LiteralPath $catalogPath -Raw | ConvertFrom-Json
+    $catalogText = [IO.File]::ReadAllText($catalogPath, [Text.UTF8Encoding]::new($false))
+    $catalog = $catalogText | ConvertFrom-Json
 } else {
     $catalog = @()
 }
