@@ -2,11 +2,11 @@
   {
     "id": "a5",
     "name": "Bakugan",
-    "price": 59.9,
+    "price": 100,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Figura transformable.",
-    "emoji": "🐉",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/bakugan.jpeg"
   },
   {
@@ -42,11 +42,11 @@
   {
     "id": "mh-draculaura",
     "name": "Draculaura primera edición",
-    "price": 450,
+    "price": 280,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
-    "emoji": "🧸",
+    "emoji": "🧛",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
   },
   {
