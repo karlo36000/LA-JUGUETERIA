@@ -3,30 +3,30 @@
         "id":  "a5",
         "name":  "Bakugan",
         "price":  59.9,
-        "cat":  "NiÃƒÆ’Ã‚Â±os",
+        "cat":  "NiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â±os",
         "stock":  "Disponible",
         "desc":  "Figura transformable.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚ÂÃ¢â‚¬Â°",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã‚Â°",
         "image":  "images/bakugan.jpeg"
     },
     {
         "id":  "a6",
-        "name":  "Barbie de colecciÃƒÆ’Ã‚Â³n",
+        "name":  "Barbie de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n",
         "price":  160,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "ArtÃƒÆ’Ã‚Â­culo de colecciÃƒÆ’Ã‚Â³n. Consultar detalles.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â‚¬â€œ",
+        "desc":  "ArtÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­culo de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n. Consultar detalles.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“",
         "image":  "images/batbie.jpeg"
     },
     {
         "id":  "a4",
         "name":  "Beyblade",
         "price":  49.9,
-        "cat":  "NiÃƒÆ’Ã‚Â±os",
+        "cat":  "NiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â±os",
         "stock":  "Disponible",
-        "desc":  "DiversiÃƒÆ’Ã‚Â³n y batallas de trompos.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã…â€™Ã¢â€šÂ¬",
+        "desc":  "DiversiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n y batallas de trompos.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã¢â‚¬â„¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬",
         "image":  "images/beyblade.jpeg"
     },
     {
@@ -35,28 +35,28 @@
         "price":  120,
         "cat":  "Coleccionistas",
         "stock":  "Disponible",
-        "desc":  "Producto de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã…Â¡Ã¢â‚¬â€",
+        "desc":  "Producto de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â¡ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â",
         "image":  "images/carro draculaura.jpeg"
     },
     {
         "id":  "mh-draculaura",
-        "name":  "Draculaura primera ediciÃƒÆ’Ã‚Â³n",
+        "name":  "Draculaura primera ediciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n",
         "price":  280,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Pieza de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â§Ã¢â‚¬Âº",
+        "desc":  "Pieza de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âº",
         "image":  "images/DRACULAURA 1 EDICION.jpeg"
     },
     {
         "id":  "hotwheels",
         "name":  "Hot Wheels",
         "price":  35,
-        "cat":  "NiÃƒÆ’Ã‚Â±os",
+        "cat":  "NiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â±os",
         "stock":  "Disponible",
-        "desc":  "VehÃƒÆ’Ã‚Â­culo de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚ÂÃ…Â½ÃƒÂ¯Ã‚Â¸Ã‚Â",
+        "desc":  "VehÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­culo de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚ÂÃƒâ€¦Ã‚Â½ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â",
         "image":  "images/hot wheels.jpeg"
     },
     {
@@ -65,8 +65,8 @@
         "price":  75,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Figura de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â ",
+        "desc":  "Figura de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¤Ãƒâ€šÃ‚Â ",
         "image":  "images/jessie toy story.jpeg"
     },
     {
@@ -75,18 +75,18 @@
         "price":  280,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Pieza de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â§Ã¢â‚¬Âº",
+        "desc":  "Pieza de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âº",
         "image":  "images/MONSTERHIGH2.jpeg"
     },
     {
         "id":  "tonka",
-        "name":  "CamiÃƒÆ’Ã‚Â³n Tonka",
+        "name":  "CamiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n Tonka",
         "price":  69.9,
-        "cat":  "NiÃƒÆ’Ã‚Â±os",
+        "cat":  "NiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â±os",
         "stock":  "Disponible",
-        "desc":  "CamiÃƒÆ’Ã‚Â³n de juguete resistente.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã…Â¡Ã…Â¡",
+        "desc":  "CamiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n de juguete resistente.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â¡Ãƒâ€¦Ã‚Â¡",
         "image":  "images/volquete tonka.jpeg"
     },
     {
@@ -95,8 +95,8 @@
         "price":  75,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Figura de colecciÃƒÆ’Ã‚Â³n.",
-        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â ",
+        "desc":  "Figura de colecciÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³n.",
+        "emoji":  "ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¤Ãƒâ€šÃ‚Â ",
         "image":  "images/woody.jpeg"
     }
 ]
