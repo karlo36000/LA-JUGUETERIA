@@ -3,30 +3,30 @@
         "id":  "a5",
         "name":  "Bakugan",
         "price":  59.9,
-        "cat":  "NiÃƒÂ±os",
+        "cat":  "NiÃƒÆ’Ã‚Â±os",
         "stock":  "Disponible",
         "desc":  "Figura transformable.",
-        "emoji":  "Ã°Å¸Ââ€°",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚ÂÃ¢â‚¬Â°",
         "image":  "images/bakugan.jpeg"
     },
     {
         "id":  "a6",
-        "name":  "Barbie de colecciÃƒÂ³n",
+        "name":  "Barbie de colecciÃƒÆ’Ã‚Â³n",
         "price":  160,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "ArtÃƒÂ­culo de colecciÃƒÂ³n. Consultar detalles.",
-        "emoji":  "Ã°Å¸â€™â€“",
+        "desc":  "ArtÃƒÆ’Ã‚Â­culo de colecciÃƒÆ’Ã‚Â³n. Consultar detalles.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã¢â‚¬â€œ",
         "image":  "images/batbie.jpeg"
     },
     {
         "id":  "a4",
         "name":  "Beyblade",
         "price":  49.9,
-        "cat":  "NiÃƒÂ±os",
+        "cat":  "NiÃƒÆ’Ã‚Â±os",
         "stock":  "Disponible",
-        "desc":  "DiversiÃƒÂ³n y batallas de trompos.",
-        "emoji":  "Ã°Å¸Å’â‚¬",
+        "desc":  "DiversiÃƒÆ’Ã‚Â³n y batallas de trompos.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã…â€™Ã¢â€šÂ¬",
         "image":  "images/beyblade.jpeg"
     },
     {
@@ -35,28 +35,28 @@
         "price":  120,
         "cat":  "Coleccionistas",
         "stock":  "Disponible",
-        "desc":  "Producto de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸Å¡â€”",
+        "desc":  "Producto de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã…Â¡Ã¢â‚¬â€",
         "image":  "images/carro draculaura.jpeg"
     },
     {
         "id":  "mh-draculaura",
-        "name":  "Draculaura primera ediciÃƒÂ³n",
+        "name":  "Draculaura primera ediciÃƒÆ’Ã‚Â³n",
         "price":  280,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Pieza de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸Â§â€º",
+        "desc":  "Pieza de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â§Ã¢â‚¬Âº",
         "image":  "images/DRACULAURA 1 EDICION.jpeg"
     },
     {
         "id":  "hotwheels",
         "name":  "Hot Wheels",
         "price":  35,
-        "cat":  "NiÃƒÂ±os",
+        "cat":  "NiÃƒÆ’Ã‚Â±os",
         "stock":  "Disponible",
-        "desc":  "VehÃƒÂ­culo de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸ÂÅ½Ã¯Â¸Â",
+        "desc":  "VehÃƒÆ’Ã‚Â­culo de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚ÂÃ…Â½ÃƒÂ¯Ã‚Â¸Ã‚Â",
         "image":  "images/hot wheels.jpeg"
     },
     {
@@ -65,8 +65,8 @@
         "price":  75,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Figura de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸Â¤Â ",
+        "desc":  "Figura de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â ",
         "image":  "images/jessie toy story.jpeg"
     },
     {
@@ -75,18 +75,18 @@
         "price":  280,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Pieza de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸Â§â€º",
+        "desc":  "Pieza de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â§Ã¢â‚¬Âº",
         "image":  "images/MONSTERHIGH2.jpeg"
     },
     {
         "id":  "tonka",
-        "name":  "CamiÃƒÂ³n Tonka",
+        "name":  "CamiÃƒÆ’Ã‚Â³n Tonka",
         "price":  69.9,
-        "cat":  "NiÃƒÂ±os",
+        "cat":  "NiÃƒÆ’Ã‚Â±os",
         "stock":  "Disponible",
-        "desc":  "CamiÃƒÂ³n de juguete resistente.",
-        "emoji":  "Ã°Å¸Å¡Å¡",
+        "desc":  "CamiÃƒÆ’Ã‚Â³n de juguete resistente.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã…Â¡Ã…Â¡",
         "image":  "images/volquete tonka.jpeg"
     },
     {
@@ -95,8 +95,8 @@
         "price":  75,
         "cat":  "Coleccionistas",
         "stock":  "Sellado en caja",
-        "desc":  "Figura de colecciÃƒÂ³n.",
-        "emoji":  "Ã°Å¸Â¤Â ",
+        "desc":  "Figura de colecciÃƒÆ’Ã‚Â³n.",
+        "emoji":  "ÃƒÂ°Ã…Â¸Ã‚Â¤Ã‚Â ",
         "image":  "images/woody.jpeg"
     }
 ]
