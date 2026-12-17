@@ -22,11 +22,11 @@
   {
     "id": "a4",
     "name": "Beyblade",
-    "price": 109,
+    "price": 49.9,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Diversión y batallas de trompos.",
-    "emoji": "🧸",
+    "emoji": "🌀",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/beyblade.jpeg"
   },
   {
@@ -52,11 +52,11 @@
   {
     "id": "hotwheels",
     "name": "Hot Wheels",
-    "price": 35,
+    "price": 99.9,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Vehículo de colección.",
-    "emoji": "🏎️",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/hot%20wheels.jpeg"
   },
   {
