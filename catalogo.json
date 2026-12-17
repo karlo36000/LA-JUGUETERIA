@@ -32,11 +32,11 @@
   {
     "id": "mh-car",
     "name": "Carro Draculaura",
-    "price": 120,
+    "price": 450,
     "cat": "Coleccionistas",
     "stock": "Disponible",
     "desc": "Producto de colección.",
-    "emoji": "🚗",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/carro%20draculaura.jpeg"
   },
   {
@@ -62,11 +62,11 @@
   {
     "id": "jessie",
     "name": "Jessie Toy Story",
-    "price": 500,
+    "price": 75,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Figura de colección.",
-    "emoji": "🧸",
+    "emoji": "🤠",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/jessie%20toy%20story.jpeg"
   },
   {
