@@ -8,7 +8,7 @@ $global:LastChangeUtc = [DateTime]::UtcNow
 
 $handler = {
     $path = $Event.SourceEventArgs.FullPath
-    if ($path -notmatch '[\\/]\.git([\\/]|$)' -and $path -notmatch '[\\/](ADMINISTRADOR|DATOS)([\\/]|$)') {
+    if ($path -notmatch '[\\/]\.git([\\/]|$)' -and $path -notmatch '[\\/](ADMINISTRADOR)([\\/]|$)') {
         $global:SyncPending = $true
         $global:LastChangeUtc = [DateTime]::UtcNow
     }

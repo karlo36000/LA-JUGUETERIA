@@ -8,6 +8,12 @@ $gh = "C:\Program Files\GitHub CLI\gh.exe"
 
 Set-Location -LiteralPath $Repository
 
+$syncImages = Join-Path $Repository "sync-images.ps1"
+& "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File $syncImages
+if ($LASTEXITCODE -ne 0) {
+    throw "No se pudo sincronizar la carpeta de imágenes."
+}
+
 if (-not (Test-Path $git)) {
     throw "No se encontró Git en $git"
 }
