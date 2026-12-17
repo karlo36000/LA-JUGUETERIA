@@ -62,7 +62,7 @@
   {
     "id": "jessie",
     "name": "Jessie Toy Story",
-    "price": 500.01,
+    "price": 500,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Figura de colección.",
