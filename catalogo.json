@@ -12,11 +12,11 @@
   {
     "id": "a6",
     "name": "Barbie de colección",
-    "price": 160,
+    "price": 360,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Artículo de colección. Consultar detalles.",
-    "emoji": "💖",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/batbie.jpeg"
   },
   {
@@ -52,11 +52,11 @@
   {
     "id": "hotwheels",
     "name": "Hot Wheels",
-    "price": 99.9,
+    "price": 35,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Vehículo de colección.",
-    "emoji": "🧸",
+    "emoji": "🏎️",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/hot%20wheels.jpeg"
   },
   {
