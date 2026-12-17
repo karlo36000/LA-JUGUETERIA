@@ -12,11 +12,11 @@
   {
     "id": "a6",
     "name": "Barbie de colección",
-    "price": 360,
+    "price": 160,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Artículo de colección. Consultar detalles.",
-    "emoji": "🧸",
+    "emoji": "💖",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/batbie.jpeg"
   },
   {
@@ -42,11 +42,11 @@
   {
     "id": "mh-draculaura",
     "name": "Draculaura primera edición",
-    "price": 280,
+    "price": 480,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
-    "emoji": "🧛",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
   },
   {
