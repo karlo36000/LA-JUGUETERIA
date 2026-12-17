@@ -32,21 +32,21 @@
   {
     "id": "mh-car",
     "name": "Carro Draculaura",
-    "price": 420,
+    "price": 120,
     "cat": "Coleccionistas",
     "stock": "Disponible",
     "desc": "Producto de colección.",
-    "emoji": "🧸",
+    "emoji": "🚗",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/carro%20draculaura.jpeg"
   },
   {
     "id": "mh-draculaura",
     "name": "Draculaura primera edición",
-    "price": 280,
+    "price": 580,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
-    "emoji": "🧛",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
   },
   {
