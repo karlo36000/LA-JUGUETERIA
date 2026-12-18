@@ -7,7 +7,7 @@
     "stock": "Disponible",
     "desc": "Figura transformable.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/bakugan.jpeg"
+    "image": "images/bakugan.jpeg"
   },
   {
     "id": "a6",
@@ -17,7 +17,7 @@
     "stock": "Sellado en caja",
     "desc": "Artículo de colección. Consultar detalles.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/batbie.jpeg"
+    "image": "images/batbie.jpeg"
   },
   {
     "id": "a4",
@@ -27,7 +27,7 @@
     "stock": "Disponible",
     "desc": "Diversión y batallas de trompos.",
     "emoji": "🌀",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/beyblade.jpeg"
+    "image": "images/beyblade.jpeg"
   },
   {
     "id": "mh-car",
@@ -37,7 +37,7 @@
     "stock": "Disponible",
     "desc": "Producto de colección.",
     "emoji": "🚗",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/carro%20draculaura.jpeg"
+    "image": "images/carro draculaura.jpeg"
   },
   {
     "id": "mh-draculaura",
@@ -47,7 +47,7 @@
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
+    "image": "images/DRACULAURA 1 EDICION.jpeg"
   },
   {
     "id": "hotwheels",
@@ -57,7 +57,7 @@
     "stock": "Disponible",
     "desc": "Vehículo de colección.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/hot%20wheels.jpeg"
+    "image": "images/hot wheels.jpeg"
   },
   {
     "id": "jessie",
@@ -67,7 +67,7 @@
     "stock": "Sellado en caja",
     "desc": "Figura de colección.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/jessie%20toy%20story.jpeg"
+    "image": "images/jessie toy story.jpeg"
   },
   {
     "id": "mh2",
@@ -77,7 +77,7 @@
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/MONSTERHIGH2.jpeg"
+    "image": "images/MONSTERHIGH2.jpeg"
   },
   {
     "id": "tonka",
@@ -87,7 +87,7 @@
     "stock": "Disponible",
     "desc": "Camión de juguete resistente.",
     "emoji": "🚚",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/volquete%20tonka.jpeg"
+    "image": "images/volquete tonka.jpeg"
   },
   {
     "id": "woody",
@@ -97,6 +97,6 @@
     "stock": "Sellado en caja",
     "desc": "Figura de colección.",
     "emoji": "🧸",
-    "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/woody.jpeg"
+    "image": "images/woody.jpeg"
   }
 ]
