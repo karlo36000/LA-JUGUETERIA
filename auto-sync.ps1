@@ -23,6 +23,23 @@ if ($LASTEXITCODE -ne 0) {
     throw "GitHub CLI no tiene una sesión activa. Ejecuta gh auth login."
 }
 
+& $git fetch origin
+if ($LASTEXITCODE -ne 0) {
+    throw "No se pudo consultar GitHub."
+}
+& $git stash push -u -m "auto-sync-temporal" *> $null
+$stashed = $LASTEXITCODE -eq 0
+& $git pull --rebase origin main
+if ($LASTEXITCODE -ne 0) {
+    throw "No se pudo integrar GitHub remoto. Revisa conflictos."
+}
+if ($stashed) {
+    & $git stash pop
+    if ($LASTEXITCODE -ne 0) {
+        throw "Los cambios locales conflictuaron al integrar GitHub."
+    }
+}
+
 $status = & $git --no-pager status --porcelain
 if (-not $status) {
     exit 0
