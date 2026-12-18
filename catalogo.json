@@ -42,21 +42,21 @@
   {
     "id": "mh-draculaura",
     "name": "Draculaura primera edición",
-    "price": 500,
+    "price": 280,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
-    "emoji": "🧸",
+    "emoji": "🧛",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
   },
   {
     "id": "hotwheels",
     "name": "Hot Wheels",
-    "price": 35,
+    "price": 99,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Vehículo de colección.",
-    "emoji": "🏎️",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/hot%20wheels.jpeg"
   },
   {
