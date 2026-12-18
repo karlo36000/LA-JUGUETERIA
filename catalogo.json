@@ -82,11 +82,11 @@
   {
     "id": "tonka",
     "name": "Camión Tonka",
-    "price": 69.9,
+    "price": 490,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Camión de juguete resistente.",
-    "emoji": "🚚",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/volquete%20tonka.jpeg"
   },
   {
