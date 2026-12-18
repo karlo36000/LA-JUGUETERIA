@@ -22,11 +22,11 @@
   {
     "id": "a4",
     "name": "Beyblade",
-    "price": 49.9,
+    "price": 109,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Diversión y batallas de trompos.",
-    "emoji": "🌀",
+    "emoji": "🧸",
     "image": "images/beyblade.jpeg"
   },
   {
