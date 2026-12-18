@@ -42,11 +42,11 @@
   {
     "id": "mh-draculaura",
     "name": "Draculaura primera edición",
-    "price": 280,
+    "price": 500,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza de colección.",
-    "emoji": "🧛",
+    "emoji": "🧸",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/DRACULAURA%201%20EDICION.jpeg"
   },
   {
@@ -82,11 +82,11 @@
   {
     "id": "tonka",
     "name": "Camión Tonka",
-    "price": 490,
+    "price": 69.9,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Camión de juguete resistente.",
-    "emoji": "🧸",
+    "emoji": "🚚",
     "image": "https://raw.githubusercontent.com/karlo36000/LA-JUGUETERIA/main/images/volquete%20tonka.jpeg"
   },
   {
