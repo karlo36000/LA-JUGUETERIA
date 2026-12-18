@@ -22,11 +22,11 @@
   {
     "id": "a4",
     "name": "Beyblade",
-    "price": 109,
+    "price": 49.9,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Diversión y batallas de trompos.",
-    "emoji": "🧸",
+    "emoji": "🌀",
     "image": "images/beyblade.jpeg"
   },
   {
@@ -82,11 +82,11 @@
   {
     "id": "tonka",
     "name": "Camión Tonka",
-    "price": 69.9,
+    "price": 459,
     "cat": "Niños",
     "stock": "Disponible",
     "desc": "Camión de juguete resistente.",
-    "emoji": "🚚",
+    "emoji": "🧸",
     "image": "images/volquete tonka.jpeg"
   },
   {
