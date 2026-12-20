@@ -122,7 +122,7 @@
   {
     "id": "mh-new-1",
     "name": "GHOULIA YELPS LENTES",
-    "price": 410,
+    "price": 280,
     "cat": "Coleccionistas",
     "stock": "Sellado en caja",
     "desc": "Pieza Monster High de colección.",
@@ -388,15 +388,5 @@
     "desc": "Pieza Monster High de colección.",
     "emoji": "🧸",
     "image": "images/02 SCARIS LAGOONA Y CLEO.jpeg"
-  },
-  {
-    "id": "mh-new-28",
-    "name": "PAREJA LOBO DRACULAURA ROMANCE",
-    "price": 280,
-    "cat": "Coleccionistas",
-    "stock": "Sellado en caja",
-    "desc": "Pieza Monster High de colección.",
-    "emoji": "🧸",
-    "image": "images/02PAREJALOBO-DRACULAURA-ROMANCE.jpeg"
   }
 ]
