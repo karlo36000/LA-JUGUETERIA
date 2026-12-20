@@ -118,5 +118,285 @@
     "desc": "Figura de colección.",
     "emoji": "🧸",
     "image": "images/woody.jpeg"
+  },
+  {
+    "id": "mh-new-1",
+    "name": "GHOULIA YELPS LENTES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01  GHOULIA YELPS-LENTES.jpeg"
+  },
+  {
+    "id": "mh-new-2",
+    "name": "ABBEY PATINES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 ABBEY + PATINES.jpeg"
+  },
+  {
+    "id": "mh-new-3",
+    "name": "ABBEY BOMINABLE COLLARBLANCO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 ABBEY BOMINABLE-COLLARBLANCO.jpeg"
+  },
+  {
+    "id": "mh-new-4",
+    "name": "ABBEY BOMINABLE SOMBRERO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 ABBEY BOMINABLE-SOMBRERO.jpeg"
+  },
+  {
+    "id": "mh-new-5",
+    "name": "CLAWDEEN WOLF AULLA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 CLAWDEEN WOLF AULLA.jpeg"
+  },
+  {
+    "id": "mh-new-6",
+    "name": "CLAWDEEN WOLF LLAVE",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 CLAWDEEN WOLF+LLAVE.jpeg"
+  },
+  {
+    "id": "mh-new-7",
+    "name": "CLAWDEEN WOLF COLLARBLANCO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 CLAWDEEN WOLF-COLLARBLANCO.jpeg"
+  },
+  {
+    "id": "mh-new-8",
+    "name": "CLEO DE NILE SET PLAYA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 CLEO DE NILE SET PLAYA.jpeg"
+  },
+  {
+    "id": "mh-new-9",
+    "name": "CLEO DE NILO BOLSO Y VASO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 CLEO DE NILO-BOLSO Y VASO.jpeg"
+  },
+  {
+    "id": "mh-new-10",
+    "name": "DRACULAURA SET BELLEZA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 DRACULAURA SET BELLEZA.jpeg"
+  },
+  {
+    "id": "mh-new-11",
+    "name": "FRANKIE PATINES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 FRANKIE + PATINES.jpeg"
+  },
+  {
+    "id": "mh-new-12",
+    "name": "FRANKIE STEIN BOLSO Y VASO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 FRANKIE STEIN BOLSO Y VASO.jpeg"
+  },
+  {
+    "id": "mh-new-13",
+    "name": "FRANKIE STEIN SACACHISPANEGRA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 FRANKIE STEIN SACACHISPANEGRA.jpeg"
+  },
+  {
+    "id": "mh-new-14",
+    "name": "FRANKIE STEIN LLAVE",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 FRANKIE STEIN+LLAVE.jpeg"
+  },
+  {
+    "id": "mh-new-15",
+    "name": "GHOULIA PATINES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 GHOULIA + PATINES.jpeg"
+  },
+  {
+    "id": "mh-new-16",
+    "name": "LAGOONA PATINES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 LAGOONA + PATINES.jpeg"
+  },
+  {
+    "id": "mh-new-17",
+    "name": "LAGOONA BLUE CARTERA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 LAGOONA BLUE+CARTERA.jpeg"
+  },
+  {
+    "id": "mh-new-18",
+    "name": "LAGOONA BLUE BOTAS",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 LAGOONA BLUE-BOTAS.jpeg"
+  },
+  {
+    "id": "mh-new-19",
+    "name": "LAGOONA SET HYDRATION STATION",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 LAGOONA SET HYDRATION STATION.jpeg"
+  },
+  {
+    "id": "mh-new-20",
+    "name": "LAGUNA BLUE BOTAS",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 LAGUNA BLUE-BOTAS.jpeg"
+  },
+  {
+    "id": "mh-new-21",
+    "name": "OPERETA MASCOTA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 OPERETA+MASCOTA.jpeg"
+  },
+  {
+    "id": "mh-new-22",
+    "name": "OPERETTA PATINES",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 OPERETTA + PATINES.jpeg"
+  },
+  {
+    "id": "mh-new-23",
+    "name": "SPECTRA VONDERGEIST",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 SPECTRA VONDERGEIST.jpeg"
+  },
+  {
+    "id": "mh-new-24",
+    "name": "VESTIDO ABBY BOMINABLE MINI PELUCHENEGRO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 VESTIDO ABBY BOMINABLE  MINI+PELUCHENEGRO.jpeg"
+  },
+  {
+    "id": "mh-new-25",
+    "name": "VESTIDO OPERETA",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/01 VESTIDO OPERETA.jpeg"
+  },
+  {
+    "id": "mh-new-26",
+    "name": "MOSTER HIGH COFFIN BEAN",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/02 MOSTER HIGH-COFFIN BEAN.jpeg"
+  },
+  {
+    "id": "mh-new-27",
+    "name": "SCARIS LAGOONA Y CLEO",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/02 SCARIS LAGOONA Y CLEO.jpeg"
+  },
+  {
+    "id": "mh-new-28",
+    "name": "PAREJA LOBO DRACULAURA ROMANCE",
+    "price": 280,
+    "cat": "Coleccionistas",
+    "stock": "Sellado en caja",
+    "desc": "Pieza Monster High de colección.",
+    "emoji": "🧸",
+    "image": "images/02PAREJALOBO-DRACULAURA-ROMANCE.jpeg"
   }
 ]
