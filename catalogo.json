@@ -1,13 +1,23 @@
 [
   {
-    "id": "p1797801271397",
-    "name": "LOBO Y DRACULAURA",
+    "id": "p1797801340827",
+    "name": "LAGOONA Y CLEO",
     "price": 899,
     "cat": "Niñas",
     "stock": "Disponible",
-    "desc": "ROMANCE",
+    "desc": "SCARIS",
     "emoji": "🧸",
-    "image": "images/p1797801271397-1797801272834.jpeg"
+    "image": "images/p1797801340827-1797801342729.jpeg"
+  },
+  {
+    "id": "p1797801188674",
+    "name": "2 MUÑECAS LOBO Y DRACULAURA",
+    "price": 899,
+    "cat": "Niñas",
+    "stock": "Disponible",
+    "desc": "EDICION ROMANCE",
+    "emoji": "🧸",
+    "image": "images/p1797801188674-1797801201273.jpeg"
   },
   {
     "id": "a5",
